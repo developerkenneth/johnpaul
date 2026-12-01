@@ -1,0 +1,27 @@
+main {
+  border: 10px solid green;
+  position: relative;
+  padding: 45px;
+}
+
+/* using fixed position */
+/* .box {
+  background-color: aquamarine;
+  padding: 20px;
+  border: 10px solid red;
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+} */
+
+.box {
+  position: absolute;
+  /* top: 0; */
+  bottom: -50px;
+  left: 0;
+  background-color: aquamarine;
+  padding: 20px;
+  border: 10px solid red;
+}

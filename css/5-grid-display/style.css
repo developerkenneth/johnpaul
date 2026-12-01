@@ -1,0 +1,14 @@
+main {
+  border: 10px solid green;
+  display: grid;
+  /* setting the number of cols per row */
+  /* grid-template-columns: 1fr 1fr; */
+  /* grid-template-columns: 25% 25% 25% 25%; */
+  grid-template-columns: 300px 300px 300px 300px;
+  grid-template-rows: 65% 35%;
+  gap: 1px;
+}
+.box {
+  padding: 20px;
+  border: 10px solid red;
+}

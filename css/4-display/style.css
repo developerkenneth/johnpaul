@@ -1,0 +1,13 @@
+main {
+  border: 10px solid green;
+  display: flex;
+  height: 600px;
+  /* how the continent is aligned in the x axis */
+  justify-content: space-evenly;
+  /* how the content are aligned in the y axis */
+  align-items: center;
+}
+.box {
+  padding: 20px;
+  border: 10px solid red;
+}
