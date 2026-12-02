@@ -1,0 +1,66 @@
+/* all selector */
+* {
+  padding: 0px;
+  margin: 0px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  /* border: 3px dashed red; */
+  padding: 15px;
+
+  /* change to a shadow later */
+  border-bottom: 1px solid gray;
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+
+  /* z index prioritize which element should show above the other */
+  z-index: 1;
+  background-color: white;
+}
+
+.nav-link {
+  text-decoration: none;
+  /* border: 1px dashed red; */
+  padding: 10px;
+  letter-spacing: 3px;
+  color: black;
+}
+
+.hero-image {
+  width: 100%;
+}
+.hero-section {
+  position: relative;
+}
+.hero-text {
+  position: absolute;
+  bottom: 5%;
+  left: 2%;
+  font-weight: lighter;
+  letter-spacing: 3px;
+  color: #5a5c6c;
+}
+
+main {
+  /* border: 2px dashed red; */
+  max-width: 1000px;
+  margin: auto;
+}
+
+.container {
+  /* border: dashed 4px green; */
+  margin: 75px 0px;
+}
+
+.about-image {
+  width: 100%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
