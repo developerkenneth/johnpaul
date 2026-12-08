@@ -63,4 +63,79 @@ main {
 .grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.title {
+  font-weight: 500;
+  letter-spacing: 3px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.sub-title {
+  font-size: 1rem;
+  letter-spacing: 3px;
+  margin-top: 45px;
+  margin-bottom: 25px;
+}
+
+.line-spacing {
+  line-height: 25px;
+}
+
+.mt-20 {
+  margin-top: 20px;
+}
+
+.gray-text {
+  color: gray;
+}
+
+.highlighted {
+  background-color: lightgray;
+  padding: 10px;
+}
+
+.small-text {
+  font-size: 14px;
+}
+
+.medium-text {
+  font-size: 20px;
+}
+
+.mt-40 {
+  margin-top: 40px;
+}
+
+.blue-heading {
+  color: #607d8b;
+  font-size: 18px;
+}
+
+.input-style {
+  width: 100%;
+  padding: 15px 5px;
+  border: none;
+  border-bottom: 1px solid gray;
+}
+
+/* pseudo class for focus */
+.input-style:focus {
+  outline: 3px solid #658eeb;
+}
+
+button {
+  border: none;
+  padding: 10px 15px;
+  text-transform: uppercase;
+}
+
+/* pseudo class for hover */
+button:hover {
+  background-color: gray;
+  cursor: pointer;
 }
