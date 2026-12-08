@@ -1,0 +1,8 @@
+.box {
+  width: 400px;
+  height: 300px;
+  border: 5px dashed red;
+  /* margin-left: auto; */
+  margin: auto;
+  box-shadow: 40px 10px 100px red;
+}
